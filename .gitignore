@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Generated numerical data and model checkpoints
+data/*.npz
+!data/L_alak_adatbazis_v3_80cases.npz
+data/*.json
+data/*.csv
+checkpoints/
+outputs/
+*.eqx
+*.ckpt
+
+# OpenFOAM and runtime outputs
+logs_dataset_generation/
+postProcessing/
+processor*/
+[0-9]*/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+# Install a platform-appropriate JAX build separately when GPU acceleration is needed.
+jax>=0.4
+jaxlib>=0.4
+equinox>=0.11
+optax>=0.2
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
